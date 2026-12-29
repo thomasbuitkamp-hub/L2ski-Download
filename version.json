@@ -1,0 +1,36 @@
+{
+ "versionCode": 3,
+ "versionName": "1.2",
+ "apk": "https://github.com/thomasbuitkamp-hub/L2ski-Download/releases/latest/download/L2ski.apk",
+ "changelog": [
+  {
+   "version": "1.2",
+   "changes": [
+    "Listen merken sich ihre Stelle: Nach dem Öffnen einer Übung landest du wieder genau dort, wo du warst. Das gilt auch beim Wechsel zwischen den Reitern",
+    "Der Tagesplan bleibt den ganzen Tag gleich, auch wenn du zwischendurch etwas abhakst",
+    "Offene Abschnitte und angefangenes Feedback bleiben erhalten"
+   ]
+  },
+  {
+   "version": "1.1",
+   "changes": [
+    "18 neue Übungen in drei Stufen: Sportlich fahren, Schwieriges Gelände, Rennlauf und Profi",
+    "Alle Videos neu: Bewegungen sind flüssig, Arme verschwinden nicht mehr im Körper, Füße rutschen beim Gehen nicht mehr, Ski liegen richtig auf dem Schnee",
+    "Hinfallen und Aufstehen zeigt jetzt den ganzen Ablauf von vorn",
+    "Neu unter „Wissen“: Der Weg zum Skiprofi und Sicherheit abseits der Piste",
+    "Neu unter „Mehr“: Download-Link teilen"
+   ]
+  },
+  {
+   "version": "1.0",
+   "changes": [
+    "Erste Version: 32 Übungen vom ersten Schritt im Skischuh bis zum Carven, jede mit Kurzvideo",
+    "Tagesplan passend zu Alter und Können, Übungen zum Abhaken",
+    "Eltern-Anleitung: was du machst, was dein Kind macht und was du sagst",
+    "Pistenmodus mit großen Knöpfen, Vorlesen und Bedienung über die Lautstärketasten",
+    "Mehrere Fahrer, Ausrüstungs-Checkliste, Pistenregeln und Hilfe im Notfall"
+   ]
+  }
+ ],
+ "feedback": "https://script.google.com/macros/s/AKfycbyrWJsUzcN7MN82dLtK4We9jNB7BDBNJabdVeqXLkOzKVousjqTnW8vnIlpw47Tf7Y/exec"
+}
